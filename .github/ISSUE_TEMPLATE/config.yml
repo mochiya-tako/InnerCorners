@@ -4,5 +4,5 @@ contact_links:
     url: https://github.com/mochiya-tako/InnerCorners/security/advisories/new
     about: Report vulnerabilities or confidential pointer-safety issues privately.
   - name: Recommended Beta release
-    url: https://github.com/mochiya-tako/InnerCorners/releases/tag/v0.12.0-beta.1
+    url: https://github.com/mochiya-tako/InnerCorners/releases/tag/v0.12.0-beta.2
     about: Download the current recommended build and read its limitations.

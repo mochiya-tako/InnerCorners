@@ -560,7 +560,7 @@ final class AppModel: ObservableObject {
 
     func copyDiagnostics() {
         var lines = [
-            "InnerCorners GE \(versionDescription)",
+            "InnerCorners \(versionDescription)",
             ProcessInfo.processInfo.operatingSystemVersionString,
             "accessibility=\(accessibilityGranted)",
             "eventPosting=\(eventPostingGranted)",

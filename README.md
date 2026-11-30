@@ -1,4 +1,4 @@
-# InnerCorners GE v0.12.0 Beta 1
+# InnerCorners v0.12.0 Beta 2
 
 [English](#english) | [日本語](#日本語)
 
@@ -6,25 +6,25 @@
 
 | Download | ダウンロード | Link |
 | --- | --- | --- |
-| **Recommended: GE Beta 1 — Apple Silicon** | **推奨：GE Beta 1 — Apple Silicon** | [Download Beta 1 ZIP](https://github.com/mochiya-tako/InnerCorners/releases/download/v0.12.0-beta.1/InnerCorners-GE-v0.12.0-beta.1-build71-arm64.app.zip) |
+| **Recommended: Beta 2 — Apple Silicon** | **推奨：Beta 2 — Apple Silicon** | [Download Beta 2 ZIP](https://github.com/mochiya-tako/InnerCorners/releases/download/v0.12.0-beta.2/InnerCorners-v0.12.0-beta.2-build72-arm64.app.zip) |
 | Legacy comparison: RC7 — Apple Silicon | 旧版比較用：RC7 — Apple Silicon | [Download RC7 ZIP](https://github.com/mochiya-tako/InnerCorners/releases/download/v0.11.0-rc.7/InnerCorners-v0.11.0-rc.7-arm64.app.zip) |
 | All releases | すべてのリリース | [GitHub Releases](https://github.com/mochiya-tako/InnerCorners/releases) |
-| **Recommended Beta source** | **推奨Beta版ソース** | [Download source ZIP](https://github.com/mochiya-tako/InnerCorners/releases/download/v0.12.0-beta.1/InnerCorners-GE-v0.12.0-beta.1-build71-source.zip) |
+| **Recommended Beta source** | **推奨Beta版ソース** | [Download source ZIP](https://github.com/mochiya-tako/InnerCorners/releases/download/v0.12.0-beta.2/InnerCorners-v0.12.0-beta.2-build72-source.zip) |
 
 > [!IMPORTANT]
-> **GE Beta 1 is the recommended download for normal testing. RC7 is retained only as a legacy comparison and fallback.**
+> **Beta 2 is the recommended download for normal testing. RC7 is retained only as a legacy comparison and fallback.**
 >
-> **通常の試用にはGE Beta 1を推奨します。RC7は旧版との比較・切り分け用として残しています。**
+> **通常の試用にはBeta 2を推奨します。RC7は旧版との比較・切り分け用として残しています。**
 >
-> GE Beta 1 is a locally validated GitHub pre-release. It is ad-hoc signed and has not been notarized or tested on another Mac. Review the release notes and keep the emergency bypass and quit paths available while testing.
+> Beta 2 is a GitHub pre-release. It is ad-hoc signed and not notarized. Review the release notes and keep the emergency bypass and quit paths available while testing.
 >
-> GE Beta 1はローカル検証済みのGitHubプレリリースです。アドホック署名で、公証および別のMacでの動作確認は未完了です。リリースノートを確認し、試用中は緊急通過と緊急終了を利用できる状態にしてください。
+> Beta 2はGitHubプレリリースです。アドホック署名で、公証は未完了です。リリースノートを確認し、試用中は緊急通過と緊急終了を利用できる状態にしてください。
 
 ## Screenshots / スクリーンショット
 
 | Japanese / 日本語 | English / 英語 |
 | --- | --- |
-| <img src="docs/images/settings-ja.png" alt="InnerCorners GE settings in Japanese" width="440"> | <img src="docs/images/settings-en.png" alt="InnerCorners GE settings in English" width="440"> |
+| <img src="docs/images/settings-ja.png" alt="InnerCorners settings in Japanese" width="440"> | <img src="docs/images/settings-en.png" alt="InnerCorners settings in English" width="440"> |
 
 ## English
 

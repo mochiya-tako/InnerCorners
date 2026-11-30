@@ -4,7 +4,7 @@ Thank you for helping improve InnerCorners.
 
 ## Before opening an issue
 
-- Check existing issues and the current [Beta release notes](https://github.com/mochiya-tako/InnerCorners/releases/tag/v0.12.0-beta.1).
+- Check existing issues and the current [Beta release notes](https://github.com/mochiya-tako/InnerCorners/releases/tag/v0.12.0-beta.2).
 - Do not deliberately reproduce a pointer-stuck condition if the normal report already contains enough information.
 - Remove personal information from screenshots and diagnostics.
 - Report security-sensitive behavior privately as described in [SECURITY.md](SECURITY.md).

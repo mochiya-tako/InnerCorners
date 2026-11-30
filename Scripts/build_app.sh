@@ -3,16 +3,16 @@ set -euo pipefail
 
 SCRIPT_DIR=${0:A:h}
 PROJECT_DIR=${SCRIPT_DIR:h}
-BUILD_DIR="${TMPDIR%/}/InnerCorners-GE-release-build"
-APP_NAME="InnerCorners GE.app"
+BUILD_DIR="$(mktemp -d "${TMPDIR:-/tmp}/innercorners-build.XXXXXX")"
+APP_NAME="InnerCorners.app"
 APP_DIR="$BUILD_DIR/$APP_NAME"
 RESOURCE_DIR="$APP_DIR/Contents/Resources"
 ICON_BUILD_DIR="$BUILD_DIR/generated-icons"
 VERIFY_DIR="$BUILD_DIR/verify"
-OUTPUT_ZIP="$PROJECT_DIR/outputs/InnerCorners-GE-v0.12.0-beta.1-build71-arm64.app.zip"
+OUTPUT_ZIP="$PROJECT_DIR/outputs/InnerCorners-v0.12.0-beta.2-build72-arm64.app.zip"
 CACHE_DIR="$BUILD_DIR/clang-cache"
 
-rm -rf "$BUILD_DIR" "$PROJECT_DIR/work/clang-cache"
+trap 'rm -rf -- "$BUILD_DIR"' EXIT
 mkdir -p "$APP_DIR/Contents/MacOS" "$RESOURCE_DIR" "$CACHE_DIR" "$PROJECT_DIR/outputs"
 
 CLANG_MODULE_CACHE_PATH="$CACHE_DIR" swiftc \
